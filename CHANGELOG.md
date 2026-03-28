@@ -23,3 +23,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `rodar` dependency switched from path to Hex (`~> 1.4`)
 - Added `rodar_release` and `ex_doc` dev dependencies
 - Documentation accurately describes result storage as handled by `Rodar.Activity.Task.Script` under `:script_result` / `output_variable`
+- Configure `rodar_release` with `:ai_cmd` set to Claude Code in `config/config.exs`
